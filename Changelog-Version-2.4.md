@@ -14,6 +14,20 @@ Upgrading in TYPO3 v7 does not work smoothly, because of the vendor namespace ch
 
 # Changes
 
+## Version 2.4.2
+
+Release date: 2017-09-21
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.4.1...2.4.2>
+
+    2ffd0d7 [RELEASE] Release version 2.4.2
+    841e3bf [TASK] Stick closer to the behaviour of GeneralUtility::getUrl()
+    5b9c6b9 [BUGFIX] Format headers to be understood by GuzzleHttp
+    17db1f2 [BUGFIX] Fix Basic Auth in TYPO3 >8.1
+    b3e9eb0 [BUGFIX] Correct filename
+    c50f651 [TASK] Add a link pointing to the changelog
+    ed71f9c [TASK] Raise version to 2.4.2-dev
+
 ## Version 2.4.1
 
 Release date: 2017-04-05

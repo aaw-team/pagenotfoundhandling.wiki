@@ -18,6 +18,8 @@ Upgrading in TYPO3 v7 does not work smoothly, because of the vendor namespace ch
 
 Release date: 2017-09-21
 
+**Important note:** clear the system caches (re-build TCA caches) after updating to version 2.4.2!
+
 View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.4.1...2.4.2>
 
     2ffd0d7 [RELEASE] Release version 2.4.2

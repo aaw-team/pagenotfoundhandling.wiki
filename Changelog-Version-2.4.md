@@ -14,6 +14,19 @@ Upgrading in TYPO3 v7 does not work smoothly, because of the vendor namespace ch
 
 # Changes
 
+## Version 2.4.3
+
+Release date: 2017-10-10
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.4.2...2.4.3>
+
+    980c6c2 [RELEASE] Release version 2.4.3
+    8511d18 [TASK] Replace tabs with spaces
+    be0de4d [BUGFIX] Always use RequestFactory in TYPO3 >= 8.1
+    ca20446 [FEATURE] Add option debugGetUrlError
+    6be481f [TASK] Remove old unused code
+    faea157 [TASK] Raise version to 2.4.3-dev
+
 ## Version 2.4.2
 
 Release date: 2017-09-21

@@ -14,6 +14,18 @@ Upgrading in TYPO3 v7 does not work smoothly, because of the vendor namespace ch
 
 # Changes
 
+## Version 2.4.5
+
+Release date: 2017-11-23
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.4.3...2.4.5>
+
+    72ca329 [RELEASE] Release version 2.4.5
+    f291414 [TASK] Raise version to 2.4.5-dev
+    014c4dd [RELEASE] Release version 2.4.4
+    cb18f4b [TASK] Add option requestTimeout
+    3e5a105 [TASK] Raise version to 2.4.4-dev
+
 ## Version 2.4.3
 
 Release date: 2017-10-10

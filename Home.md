@@ -10,5 +10,9 @@
 ## Changelog
 See [[Changelog]].
 
+## Troubleshooting
+
+See [[Troubleshooting]].
+
 ## Planning for version 3
 See [[Planning version 3]].

@@ -18,5 +18,18 @@ Log into the server with ssh and test `$url` (from debug output, use `advanced.d
 
 ### Common problems
 
-* Domain name cannot be resolved => make the DNS for the domain available to the server or add the domain to the server's `/etc/hosts` file.
-* Self-signed SSL certificate (mostly in dev or staging environments) => either make the server (NOT your browser!) trust your certificate or simply setup/test the 403/404 page without SSL/TLS. As a last resort, the verification of certificates could be disabled (for the requesting library), which is **strongly discouraged because this is a security problem!** It is too easy to forget such a configuration and stage it to a productive server.
+**1. Domain name cannot be resolved**
+
+Make the DNS for the domain available to the server or add the domain to the server's `/etc/hosts` file.
+
+**2. Self-signed SSL certificate (mostly in dev or staging environments)**
+
+Either make the server (NOT your browser!) trust your certificate or simply setup/test the 403/404 page without SSL/TLS. As a last resort, the verification of certificates could be disabled (for the requesting library), which is **strongly discouraged because this is a security problem!** It is too easy to forget such a configuration and stage it to a productive server.
+
+**3. The access to the website is protected (with `mod_auth_*` from apache for example)**
+
+Check whether there is any authentication/authorization rule that *excludes the webserver machine* (such as `Require [not] ip xyz` or `Allow from xyz` or `Deny from xyz` etc) and either remove them or change them to allow requests from the webserver itself too.
+
+Note: pagenotfoundhandling is able to detect the `Authorization` HTTP header and re-uses it for fetching the 403/404 page. Which means that a simple password-only authentication will "just work".
+
+Note 2: If you use digest authentication, credentials can be configured in `http.digestAuthentication` in [Extension Manager configuration](https://docs.typo3.org/typo3cms/extensions/pagenotfoundhandling/Configuration/ExtensionManager/Index.html#http-options). But: better use basic authentication in combination with https because digest authentication has numerous security problems.

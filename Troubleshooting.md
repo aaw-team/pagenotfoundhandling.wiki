@@ -2,7 +2,9 @@
 
 ## Something went wrong (-> start here <-)
 
-First, go to Extension Manager configuration and enable the option `advanced.debugGetUrlError`. Then go through the following list step-by-step:
+First of all: ensure you have the latest version of pagenotfoundhandling installed.
+
+Next, go to Extension Manager configuration and enable the option `advanced.debugGetUrlError`. Then go through the following list step-by-step:
 
 1. Call an inexistent page to trigger the 404 case. If you do not see any debug output, there is no 404 page configured (`default404Page`) => configure a `default404Page`.
 2. If still no debug output is shown, make sure to add your server's IP to `$GLOBALS['TYPO3_CONF_VARS']['SYS']['devIPmask']`.

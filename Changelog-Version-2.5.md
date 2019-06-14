@@ -4,6 +4,18 @@ Upgrade the extension via ExtensionManager (or composer).
 
 # Changes
 
+## Version 2.5.1
+
+Release date: 2019-06-11
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.5.0...2.5.1>
+
+    258b450 [RELEASE] Release version 2.5.1
+    b0f5a6e [TASK] Update documentation
+    02f2cd8 [TASK] Change documentation URL in other places as well
+    fd19a7b [TASK] Change documentation URL
+    ff8304d [TASK] Raise version to 2.5.1-dev
+
 ## Version 2.5.0
 
 Release date: 2019-06-13

@@ -2,6 +2,13 @@
 
 Upgrade the extension via ExtensionManager (or composer).
 
+## Upgrade from pagenotfoundhandling v2.4.x:
+
+* Check requirements:
+  * PHP: `>=7`
+  * TYPO3: `v8.7` or `v9.5`
+* In TYPO3 v9 only: make sure there are no errorHandlers registered for errorCode values 404 and 403 in Site Configuration. Because they would supersede this extension (https://docs.typo3.org/p/aaw-team/pagenotfoundhandling/2.5/en-us/Administration/Index.html#installation).
+
 # Changes
 
 ## Version 2.5.2

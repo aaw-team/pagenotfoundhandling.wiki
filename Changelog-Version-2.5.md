@@ -4,6 +4,17 @@ Upgrade the extension via ExtensionManager (or composer).
 
 # Changes
 
+## Version 2.5.2
+
+Release date: 2019-06-24
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.5.1...2.5.2>
+
+    a10a71f [RELEASE] Release version 2.5.2
+    af48734 [BUGFIX] Fix language handling in TYPO3 > v9.2
+    30249d4 [BUGFIX] Do not allow setting headers beginning with HTTP/
+    8e2b9f7 [TASK] Raise version to 2.5.2-dev
+
 ## Version 2.5.1
 
 Release date: 2019-06-14

@@ -11,6 +11,16 @@ Upgrade the extension via ExtensionManager (or composer).
 
 # Changes
 
+## Version 2.5.3
+
+Release date: 2019-10-22
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2.5.2...2.5.3>
+
+    02f287a [RELEASE] Release version 2.5.3
+    f0bf1c7 [BUGFIX] Make sure to have a valid Site object available
+    d627a11 [TASK] Raise version 2.5.3-dev
+
 ## Version 2.5.2
 
 Release date: 2019-06-24

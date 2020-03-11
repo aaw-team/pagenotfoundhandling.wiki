@@ -15,6 +15,7 @@ Release date: 2020-03-11
 
 View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/2_5...3.0.0>
 
+    b2718ef [RELEASE] Release version 3.0.0
     dc1764c [BUGFIX] Make composer.json valid
     60dc928 [FEATURE] Add TYPO3 v10 support
     3af0a29 [BUGFIX] Make sure to have a valid Site object available

@@ -3,8 +3,8 @@
 ## Upgrade from pagenotfoundhandling v2.5
 
 * Check requirements:
-  * PHP: >=7
-  * TYPO3: v8.7 or v9.5
+  * PHP: >=7.1
+  * TYPO3: v8.7, v9.5 or v10.3
 * As of TYPO3 v9: feel encouraged to switch to the ```errorHandler``` options in TYPO3 Site Configuration
 
 # Changes

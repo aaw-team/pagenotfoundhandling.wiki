@@ -9,6 +9,17 @@
 
 # Changes
 
+## Version 3.0.1
+
+Release date: 2020-04-17
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/3.0.0...3.0.1>
+
+    cbd2bd2 [RELEASE] Release version 3.0.1
+    ca11e21 [BUGFIX] Correct version constraint for typo3/cms-core
+    a6dc33c [BUGFIX] Correct image path
+    cf71bdc [TASK] Raise version to 3.0.1-dev
+
 ## Version 3.0.0
 
 Release date: 2020-03-11

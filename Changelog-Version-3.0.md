@@ -9,6 +9,16 @@
 
 # Changes
 
+## Version 3.0.2
+
+Release date: 2020-04-27
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/3.0.1...3.0.2>
+
+    437e844 [RELEASE] Release version 3.0.2
+    501fb96 [TASK] Declare support for TYPO3 v10.4 LTS
+    922e9b4 [TASK] Raise version to 3.0.2-dev
+
 ## Version 3.0.1
 
 Release date: 2020-04-17

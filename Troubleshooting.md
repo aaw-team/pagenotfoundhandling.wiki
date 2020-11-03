@@ -32,6 +32,12 @@ Either make the server (NOT your browser!) trust your certificate or simply setu
 
 Check whether there is any authentication/authorization rule that *excludes the webserver machine* (such as `Require [not] ip xyz` or `Allow from xyz` or `Deny from xyz` etc) and either remove them or change them to allow requests from the webserver itself too.
 
-Note: pagenotfoundhandling is able to detect the `Authorization` HTTP header and re-uses it for fetching the 403/404 page. Which means that a simple password-only authentication will "just work".
+Note: pagenotfoundhandling is able to detect the `Authorization` HTTP header and re-uses it for fetching the 403/404 page. Which means that a simple password-only authentication will "just work". In some FastCGI/FPM setups though, PHP does not receive the `Authorization` header from apache. In this case, you can add the following to your `.htaccess` file (see https://www.php.net/manual/en/features.http-auth.php#114877):
+
+```
+<IfModule mod_setenvif.c>
+    SetEnvIf Authorization .+ HTTP_AUTHORIZATION=$0
+</IfModule>
+```
 
 Note 2: If you use digest authentication, credentials can be configured in `http.digestAuthentication` in [Extension Manager configuration](https://docs.typo3.org/typo3cms/extensions/pagenotfoundhandling/Configuration/ExtensionManager/Index.html#http-options). But: better use basic authentication in combination with https because digest authentication has numerous security problems.

@@ -9,6 +9,21 @@
 
 # Changes
 
+## Version 3.0.3
+
+Release date: 2021-05-06
+
+View changes: <https://github.com/aaw-team/pagenotfoundhandling/compare/3.0.2...3.0.3>
+
+    64dafd2 [RELEASE] Release version 3.0.3
+    cef6a47 [TASK] Ignore "digest" authorization header
+    6f2011f [TASK] Just pass the Authorization header along
+    9cadfde [TASK] Try all possible resources when looking for authorization header
+    cd22027 [TASK] Add extension-key to composer.json
+    4f89207 [TASK] Add branch-alias 4.x-dev for dev-master
+    b522f31 [TASK] Require the latest TYPO3 security patchlevel
+    e0c4b26 [TASK] Raise version to 3.0.3-dev
+
 ## Version 3.0.2
 
 Release date: 2020-04-27
